@@ -56,20 +56,20 @@
     <quarkus.platform.version>3.40.1</quarkus.platform.version>
 
     <compiler-plugin.version>3.16.0</compiler-plugin.version>
-    <surefire-plugin.version>3.6.1</surefire-plugin.version>
+    <surefire-plugin.version>3.7.0</surefire-plugin.version>
 
     <maven-enforcer-plugin.version>3.7.0</maven-enforcer-plugin.version>
-    <spotless-maven-plugin.version>3.10.4</spotless-maven-plugin.version>
+    <spotless-maven-plugin.version>3.12.0</spotless-maven-plugin.version>
     <spotbugs-maven-plugin.version>4.10.5.0</spotbugs-maven-plugin.version>
     <spotbugs.effort>Max</spotbugs.effort>
     <spotbugs.threshold>Medium</spotbugs.threshold>
 
-    <maven-source-plugin.version>3.4.0</maven-source-plugin.version>
+    <maven-source-plugin.version>3.5.0</maven-source-plugin.version>
     <maven-javadoc-plugin.version>3.12.0</maven-javadoc-plugin.version>
     <maven-gpg-plugin.version>3.2.8</maven-gpg-plugin.version>
     <central-publishing-maven-plugin.version>0.12.0</central-publishing-maven-plugin.version>
-    <okio.version>3.16.4</okio.version>
-    <guava.version>33.7.2-jre</guava.version>
+    <okio.version>3.18.2</okio.version>
+    <guava.version>33.8.0-jre</guava.version>
   </properties>
 
   <dependencyManagement>
